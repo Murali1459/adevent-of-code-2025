@@ -65,5 +65,5 @@ func main() {
 	for scanner.Scan() {
 		input = append(input, scanner.Text())
 	}
-	solve11(input)
+	solve22(input)
 }
